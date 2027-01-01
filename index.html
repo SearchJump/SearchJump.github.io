@@ -4,61 +4,132 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nicolas Medina — Cloud &amp; AI Security Engineer (AWS • Azure • Agentic AI)</title>
-<meta name="description" content="Nicolas Medina — Cloud and AI Security Engineer specializing in Agentic/MCP tool authorization, multi-tenant RAG isolation, private AWS Bedrock and Azure AI architectures, and automated LLM red teaming.">
+<meta name="description" content="FinTech-hardened Cloud &amp; AI Security Engineer (UTC-03:00, direct US EST/CST overlap) specializing in deterministic Agentic/MCP tool authorization, multi-tenant RAG isolation, zero-egress AWS Bedrock &amp; Azure AI architectures, and 72-Hour AI Security Audits.">
+<link rel="canonical" href="https://searchjump.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://searchjump.github.io/">
+<meta property="og:title" content="Nicolas Medina — Cloud &amp; AI Security Engineer (AWS • Azure • Agentic AI)">
+<meta property="og:description" content="Former FinTech Cybersecurity Lead building deterministic Agent/MCP authorization, multi-tenant RAG RBAC, zero-egress AWS Bedrock &amp; Azure AI infrastructure, and 72-Hour AI Security Audits. Full US EST/CST overlap.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nicolas Medina — Cloud &amp; AI Security Engineer (AWS • Azure • Agentic AI)">
+<meta name="twitter:description" content="Deterministic Agentic/MCP authorization, multi-tenant RAG RBAC, private AWS Bedrock &amp; Azure AI infrastructure, and fixed-scope 72-Hour AI Security Audits.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nicolas Medina",
+  "jobTitle": "Cloud & AI Security Engineer",
+  "url": "https://searchjump.github.io/",
+  "email": "mailto:nikcyberintel@gmail.com",
+  "sameAs": [
+    "https://github.com/SearchJump",
+    "https://www.linkedin.com/in/nmedina777/"
+  ],
+  "knowsAbout": [
+    "Agentic AI Security",
+    "Model Context Protocol (MCP) Authorization",
+    "Multi-Tenant RAG Security",
+    "AWS Bedrock Security",
+    "Azure AI Security",
+    "Adversarial Machine Learning",
+    "Post-Quantum Cryptography"
+  ]
+}
+</script>
 <style>
-:root{--bg:#FAFAFA;--surf:#FFF;--ink:#111111;--muted:#4A4E54;--acc:#0F4C81;--line:#D0D5DC;--sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+:root{--bg:#FAFAFA;--surf:#FFF;--panel:#F4F6F9;--ink:#111111;--muted:#4A4E54;--acc:#0F4C81;--line:#D0D5DC;--sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
 *,*::before,*::after{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.52;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 a:hover,a:focus-visible{color:var(--ink)}
-code{font-family:var(--mono);font-size:.86em;background:#EEF2F6;padding:.1em .34em;border:1px solid var(--line);overflow-wrap:anywhere}
-.wrap{max-width:1060px;margin:0 auto;padding:26px 20px 48px}
+code{font-family:var(--mono);font-size:.85em;background:#EEF2F6;padding:.1em .34em;border:1px solid var(--line);overflow-wrap:anywhere}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 20px 52px}
 .frame{border-top:4px solid var(--ink)}
-.mbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:10px 0;border-bottom:1px solid var(--line);font:600 .78rem/1.3 var(--mono);color:var(--acc)}
+.mbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px 0;border-bottom:1px solid var(--line);font:600 .77rem/1.3 var(--mono);color:var(--acc)}
+.qnav{display:flex;flex-wrap:wrap;gap:12px;font:700 .76rem/1.3 var(--mono)}
+.qnav a{text-decoration:none;color:var(--ink)}
+.qnav a:hover{color:var(--acc);text-decoration:underline}
 .hero{padding:24px 0 26px;border-bottom:2px solid var(--ink)}
-.hero h1{margin:0;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.08;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1{margin:0;font-size:clamp(1.95rem,4vw,2.75rem);line-height:1.08;letter-spacing:-.02em;text-transform:uppercase}
 .role{margin:8px 0 12px;font-size:clamp(1.02rem,2vw,1.22rem);font-weight:700;color:var(--acc)}
-.tz{display:inline-block;margin:0 0 14px;padding:5px 10px;background:var(--surf);border:1px solid var(--ink);border-left:4px solid var(--acc);font:600 .8rem/1.4 var(--mono)}
-.lead{margin:0 0 20px;max-width:78ch;font-size:1rem}
+.tz{display:inline-block;margin:0 0 14px;padding:5px 10px;background:var(--surf);border:1px solid var(--ink);border-left:4px solid var(--acc);font:600 .79rem/1.4 var(--mono)}
+.lead{margin:0 0 14px;max-width:82ch;font-size:1rem}
+.axiom{margin:0 0 20px;max-width:82ch;padding:10px 14px;background:var(--panel);border-left:3px solid var(--ink);font-size:.92rem;color:var(--ink)}
 .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.btn{display:inline-block;padding:10px 16px;font:700 .83rem/1.2 var(--mono);text-decoration:none;border:2px solid var(--ink)}
+.btn{display:inline-block;padding:10px 16px;font:700 .82rem/1.2 var(--mono);text-decoration:none;border:2px solid var(--ink);cursor:pointer}
 .bp{background:var(--acc);border-color:var(--acc);color:#FFF}
 .bp:hover,.bp:focus-visible{background:var(--ink);border-color:var(--ink);color:#FFF}
 .bs{background:var(--surf);color:var(--ink)}
 .bs:hover,.bs:focus-visible{background:var(--ink);color:#FFF}
-.xlinks{display:flex;flex-wrap:wrap;gap:14px;margin-left:4px;font:700 .83rem/1.3 var(--mono)}
+.xlinks{display:flex;flex-wrap:wrap;gap:14px;margin-left:4px;font:700 .82rem/1.3 var(--mono)}
 .sec{padding:24px 0;border-bottom:2px solid var(--ink)}
-.kicker{font:700 .8rem/1.3 var(--mono);color:var(--acc);letter-spacing:.05em;text-transform:uppercase}
+.kicker{font:700 .79rem/1.3 var(--mono);color:var(--acc);letter-spacing:.05em;text-transform:uppercase}
 .stitle{margin:2px 0 16px;font-size:1.18rem;text-transform:uppercase}
 .matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--ink);background:var(--surf)}
 .col{padding:16px;border-right:1px solid var(--ink)}
 .col:last-child{border-right:0}
-.cid{font:700 .75rem/1.2 var(--mono);color:var(--acc);margin-bottom:4px}
+.cid{font:700 .74rem/1.2 var(--mono);color:var(--acc);margin-bottom:4px}
 .col h3{margin:0 0 10px;font-size:1rem;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .col ul{margin:0;padding-left:16px;font-size:.89rem}
 .col li+li{margin-top:7px}
+.xpgrid{display:grid;gap:12px}
+.xpcard{border:1px solid var(--ink);background:var(--surf);padding:15px 18px}
+.xptop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.xprole{font-weight:700;font-size:.98rem}
+.xporg{font-weight:700;color:var(--acc)}
+.xpmeta{font:600 .77rem/1.3 var(--mono);color:var(--muted)}
+.xpcard ul{margin:0;padding-left:18px;font-size:.89rem}
+.xpcard li+li{margin-top:6px}
+.endorse{margin-top:12px;padding:11px 15px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);font-size:.88rem}
 .tds{display:grid;gap:12px}
 details.td{border:1px solid var(--ink);background:var(--surf)}
 details.td summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;font-weight:700}
 details.td summary::-webkit-details-marker{display:none}
 details.td[open] summary{border-bottom:1px solid var(--ink);background:#F1F5F9}
-.tt{font-size:.97rem}
-.tg{font:600 .76rem/1.2 var(--mono);color:var(--acc)}
+.tt{font-size:.96rem}
+.tg{font:600 .75rem/1.2 var(--mono);color:var(--acc)}
 .tg::after{content:" [+]";color:var(--ink)}
 details.td[open] .tg::after{content:" [-]"}
-.tgrid{display:grid;grid-template-columns:168px minmax(0,1fr);font-size:.9rem}
+.tgrid{display:grid;grid-template-columns:172px minmax(0,1fr);font-size:.9rem}
 .tk,.tv{padding:10px 14px;border-bottom:1px solid var(--line)}
-.tk{font:700 .76rem/1.3 var(--mono);text-transform:uppercase;color:var(--acc);background:#F8FAFC;border-right:1px solid var(--line)}
+.tk{font:700 .75rem/1.3 var(--mono);text-transform:uppercase;color:var(--acc);background:#F8FAFC;border-right:1px solid var(--line)}
 .tv{overflow-wrap:anywhere}
 .tgrid>:nth-last-child(-n+2){border-bottom:0}
+.submods{margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.smod{border:1px solid var(--line);background:var(--surf);padding:12px 14px;font-size:.87rem}
+.smod strong{font:700 .83rem/1.3 var(--mono);display:block;margin-bottom:4px}
+.auditbox{border:2px solid var(--ink);background:var(--surf)}
+.audithdr{padding:16px 18px;background:var(--panel);border-bottom:1px solid var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.audithdr h3{margin:0;font-size:1.05rem;text-transform:uppercase}
+.abadge{font:700 .77rem/1.2 var(--mono);color:#FFF;background:var(--acc);padding:5px 9px}
+.auditcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--ink)}
+.acol{padding:15px 16px;border-right:1px solid var(--line);font-size:.89rem}
+.acol:last-child{border-right:0}
+.acol h4{margin:0 0 8px;font:700 .78rem/1.3 var(--mono);text-transform:uppercase;color:var(--acc)}
+.acol ul{margin:0;padding-left:16px}
+.acol li+li{margin-top:6px}
+.auditftr{padding:14px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 18px;font-size:.88rem}
+.rlist{display:grid;gap:10px}
+.ritem{border:1px solid var(--ink);background:var(--surf);padding:13px 16px;display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;align-items:baseline}
+.rmeta{font:700 .75rem/1.3 var(--mono);color:var(--acc);text-transform:uppercase}
+.rbody h3{margin:0 0 4px;font-size:.96rem}
+.rbody p{margin:0;font-size:.88rem;color:var(--muted)}
 .cstrip{background:var(--surf);border:1px solid var(--ink);border-left:4px solid var(--acc);padding:13px 16px;font-size:.88rem}
 .cline{margin:0}
-.cline+.cline{margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
-.clab{font:700 .78rem/1.2 var(--mono);color:var(--acc);text-transform:uppercase;margin-right:6px}
+.cline+.cline{margin-top:7px;padding-top:7px;border-top:1px solid var(--line)}
+.clab{font:700 .77rem/1.2 var(--mono);color:var(--acc);text-transform:uppercase;margin-right:6px}
 .cbar{margin-top:24px;padding:18px 20px;border:2px solid var(--ink);background:var(--surf);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 20px}
 .ccopy strong{display:block;font-size:1rem;text-transform:uppercase}
 .ccopy span{font-size:.88rem;color:var(--muted)}
-@media(max-width:820px){.matrix{grid-template-columns:1fr}.col{border-right:0;border-bottom:1px solid var(--ink)}.col:last-child{border-bottom:0}.tgrid{grid-template-columns:1fr}.tk{border-right:0;padding-bottom:4px;border-bottom:0}.tgrid>:nth-last-child(2){border-bottom:0}}
+@media(max-width:840px){
+  .matrix,.auditcols,.submods{grid-template-columns:1fr}
+  .col,.acol{border-right:0;border-bottom:1px solid var(--line)}
+  .col:last-child,.acol:last-child{border-bottom:0}
+  .tgrid,.ritem{grid-template-columns:1fr}
+  .tk{border-right:0;padding-bottom:4px;border-bottom:0}
+  .tgrid>:nth-last-child(2){border-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -66,17 +137,25 @@ details.td[open] .tg::after{content:" [-]"}
   <div class="frame">
     <div class="mbar">
       <span>SPEC // CLOUD-AI-SEC-PORTFOLIO</span>
-      <span>ARGENTINA — UTC-03:00 (DIRECT US EST / CST OVERLAP)</span>
+      <nav class="qnav" aria-label="Section navigation">
+        <a href="#experience">Track Record</a>
+        <a href="#teardowns">Teardowns</a>
+        <a href="#audit">72-Hr Audit</a>
+        <a href="#research">Research</a>
+        <a href="./resume.pdf">Resume PDF</a>
+      </nav>
     </div>
 
     <header class="hero">
       <h1>Nicolas Medina</h1>
-      <p class="role">Cloud &amp; AI Security Engineer (AWS • Azure • Agentic AI)</p>
-      <p class="tz">UTC-03:00 (US EST/CST Overlap) | Open to US-Remote Roles &amp; 72-Hour AI Security Audits</p>
-      <p class="lead">FinTech-hardened Cloud &amp; AI Security Engineer building deterministic agent/MCP tool authorization, multi-tenant RAG isolation, and zero-egress AWS Bedrock &amp; Azure AI infrastructure that ship without surrendering trust boundaries.</p>
+      <p class="role">Cloud &amp; AI Security Engineer (AWS • Azure • Agentic AI &amp; RAG Security)</p>
+      <p class="tz">ARGENTINA — UTC-03:00 (100% US EST / CST OVERLAP) | US-REMOTE ROLES &amp; 72-HOUR AI SECURITY AUDITS</p>
+      <p class="lead">FinTech-hardened Cloud &amp; AI Security Engineer combining 21 months of greenfield banking cybersecurity leadership with deterministic Python policy-as-code for agent/MCP tool authorization, multi-tenant RAG isolation, and zero-egress AWS Bedrock &amp; Azure AI workloads.</p>
+      <p class="axiom"><strong>Architectural Principle (Shaped in Regulated Banking Operations):</strong> Prompts are not permission boundaries. Every autonomous workflow must answer two deterministic questions: <em>Who has verified authority to execute this action?</em> and <em>If containment fails, what immutable evidence survives outside the agent’s control?</em></p>
       <div class="ctas">
         <a class="btn bp" href="./resume.pdf">Download Resume (PDF)</a>
-        <a class="btn bs" href="mailto:nikcyberintel@gmail.com">Book Security Intro / Audit</a>
+        <a class="btn bs" href="#audit">72-Hour AI Security Audit Spec</a>
+        <a class="btn bs" href="mailto:nikcyberintel@gmail.com?subject=Cloud%20%26%20AI%20Security%20Engineering%20Inquiry%20%E2%80%94%20Nicolas%20Medina">Direct Email: nikcyberintel@gmail.com</a>
         <nav class="xlinks" aria-label="External profiles">
           <a href="https://github.com/SearchJump">GitHub (SearchJump)</a>
           <a href="https://www.linkedin.com/in/nmedina777/">LinkedIn</a>
@@ -84,43 +163,85 @@ details.td[open] .tg::after{content:" [-]"}
       </div>
     </header>
 
-    <section class="sec" aria-labelledby="cap-h">
+    <section class="sec" id="capabilities" aria-labelledby="cap-h">
       <div class="kicker">01 // Core Engineering Domains</div>
       <h2 class="stitle" id="cap-h">Capabilities Matrix</h2>
       <div class="matrix">
         <article class="col">
           <div class="cid">DOMAIN 01</div>
-          <h3>Agentic &amp; RAG Security</h3>
+          <h3>Agentic, MCP &amp; RAG Security</h3>
           <ul>
-            <li>Post-authentication agent &amp; MCP tool policy enforcement outside LLM prompt arguments.</li>
-            <li>Query-time RBAC vector metadata filtering (Qdrant) preventing cross-tenant RAG data leakage.</li>
-            <li>Pre-retrieval prompt-injection screening and post-generation secret redaction (OWASP LLM &amp; Agentic Top 10).</li>
+            <li>Deterministic post-authentication agent &amp; MCP tool authorization enforced outside LLM prompt arguments (preventing confused-deputy &amp; TOCTOU escalation).</li>
+            <li>Query-time RBAC vector metadata filtering (Qdrant) eliminating cross-tenant RAG data leakage.</li>
+            <li>Pre-retrieval prompt-injection screening, output secret redaction, and unauthorized-action scoring (OWASP LLM &amp; Agentic Top 10).</li>
           </ul>
         </article>
         <article class="col">
           <div class="cid">DOMAIN 02</div>
-          <h3>Cloud AI Infrastructure</h3>
+          <h3>Private Cloud AI Infrastructure</h3>
           <ul>
-            <li>Zero-public-egress AWS Bedrock &amp; Azure OpenAI inference over private VPC Interface Endpoints.</li>
-            <li>KMS envelope encryption, Entra ID to AWS IAM Identity Center federation, and least-privilege execution roles.</li>
-            <li>Deterministic Python policy-as-code CI/CD security gates (CSA MAESTRO, NIST AI RMF, AWS Well-Architected).</li>
+            <li>Zero-public-egress AWS Bedrock &amp; Azure AI inference over private VPC Interface Endpoints, TLS/443 security-group binding, and KMS envelope encryption.</li>
+            <li>Federated Microsoft Entra ID to AWS IAM Identity Center trust boundaries, Conditional Access, FIDO2, and session-revocation controls.</li>
+            <li>SageMaker model approval/rollback release gates and CI-verified Python policy-as-code (CSA MAESTRO, NIST AI RMF, AWS Well-Architected).</li>
           </ul>
         </article>
         <article class="col">
           <div class="cid">DOMAIN 03</div>
-          <h3>Offensive Validation</h3>
+          <h3>Adversarial ML/LLM &amp; Resilience</h3>
           <ul>
-            <li>Automated and manual adversarial LLM &amp; AI agent red teaming using Promptfoo, PyRIT, and Garak.</li>
-            <li>Fuzzing &amp; validation suites targeting jailbreaks, indirect prompt injection, and confused-deputy tool abuse.</li>
-            <li>Reproducible threat models and defense playbooks mapped to MITRE ATLAS and OWASP controls.</li>
+            <li>Code-level adversarial ML &amp; LLM validation harnesses (Python, PyTorch, IBM ART, Alibi) testing evasion, data poisoning, extraction, inversion, and RAG prompt bypasses (MITRE ATLAS).</li>
+            <li>Cloud incident response correlation across DNS, VPC Flow Logs, Entra sign-ins, and AWS CloudTrail.</li>
+            <li>FinTech operational resilience (ISO 22301 BCMS, NIST ISCP/DRP, DORA) and Post-Quantum Cryptography readiness (NIST FIPS 203/204 &amp; CBOM).</li>
           </ul>
         </article>
       </div>
     </section>
 
-    <section class="sec" aria-labelledby="td-h">
-      <div class="kicker">02 // Verified Reference Implementations</div>
-      <h2 class="stitle" id="td-h">Architecture Teardowns</h2>
+    <section class="sec" id="experience" aria-labelledby="xp-h">
+      <div class="kicker">02 // Commercial &amp; Research Track Record</div>
+      <h2 class="stitle" id="xp-h">Production Security Experience</h2>
+      <div class="xpgrid">
+        <article class="xpcard">
+          <div class="xptop">
+            <div><span class="xprole">Cybersecurity Lead &amp; Security Engineer (Greenfield FinTech)</span> — <span class="xporg">Banco Sucredito</span></div>
+            <div class="xpmeta">FULL-TIME · ARGENTINA · MAR 2024 – NOV 2025 (21 MOS)</div>
+          </div>
+          <ul>
+            <li><strong>Greenfield FinTech &amp; Azure AI Governance:</strong> Led security engineering initiatives from the ground up inside a regulated financial institution, establishing architectural guardrails, data-protection boundaries, and tool permissions for Azure AI agent ecosystems aligned to CSA MAESTRO and NIST frameworks.</li>
+            <li><strong>Cloud Identity &amp; Zero-Trust Access:</strong> Hardened workforce and cloud identity boundaries across Microsoft Entra ID and hybrid workloads via Conditional Access, phishing-resistant MFA/FIDO2, role-scoped IAM permissions, and time-bound privileged access.</li>
+            <li><strong>Security Operations &amp; Operational Resilience:</strong> Directed incident triage, network/identity telemetry correlation, and containment procedures while aligning ISO 22301 Business Impact Analyses (MTD/RTO) with NIST Contingency and Disaster Recovery Plans (ISCP/DRP).</li>
+          </ul>
+        </article>
+
+        <article class="xpcard">
+          <div class="xptop">
+            <div><span class="xprole">Cloud &amp; AI Security Engineer — Independent Advisory &amp; Open-Source Research</span> — <span class="xporg">SearchJump</span></div>
+            <div class="xpmeta">REMOTE (UTC-03:00 / US EST) · SEP 2025 – PRESENT</div>
+          </div>
+          <ul>
+            <li><strong>Deterministic AI Security Reference Architectures:</strong> Built and CI-tested open-source Python &amp; CloudFormation implementations covering tenant-scoped agent tool authorization, containerized Qdrant RAG RBAC pipelines, private AWS Bedrock VPC inference, Entra-to-AWS identity federation, and SageMaker release gates.</li>
+            <li><strong>Adversarial Validation &amp; Executive Threat Research:</strong> Engineered an 11-script PyTorch/ART/Alibi adversarial ML &amp; LLM attack-and-defense audit suite mapped to MITRE ATLAS, and published primary-sourced executive briefings on Agent Containment, Post-Quantum Cryptographic Trust (FIPS 203/204), and Critical Infrastructure AI risk.</li>
+          </ul>
+        </article>
+
+        <article class="xpcard">
+          <div class="xptop">
+            <div><span class="xprole">Security Incident Response Analyst</span> — <span class="xporg">Citytech S.A.</span></div>
+            <div class="xpmeta">PART-TIME · ARGENTINA · JAN 2024 – AUG 2024</div>
+          </div>
+          <ul>
+            <li>Executed part-time security alert triage, log correlation, indicator verification, and containment escalation across monitored enterprise environments.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="endorse">
+        <strong>Executive CISO Endorsement (LinkedIn Verified):</strong> <em>“Nicolas is a far-reaching professional regarding proactivity and pragmatism. His core strength is finding the engineering solution—never a ‘no’, always ‘let’s verify how we solve it.’”</em> — <strong>Ricardo Rubén Holovat, CISO at Jolo Secure</strong>
+      </div>
+    </section>
+
+    <section class="sec" id="teardowns" aria-labelledby="td-h">
+      <div class="kicker">03 // Verified Reference Implementations</div>
+      <h2 class="stitle" id="td-h">Architecture Teardowns (CI-Tested Code)</h2>
       <div class="tds">
         <details class="td" open>
           <summary>
@@ -129,29 +250,29 @@ details.td[open] .tg::after{content:" [-]"}
           </summary>
           <div class="tgrid">
             <div class="tk">Attack Surface</div>
-            <div class="tv">Confused-deputy tool calls, LLM-spoofed caller or tenant arguments, cross-tenant horizontal privilege escalation, and TOCTOU record reassignment between metadata lookup and payload retrieval.</div>
+            <div class="tv">Confused-deputy tool execution, LLM-spoofed caller or tenant parameters, horizontal cross-tenant privilege escalation, and TOCTOU record reassignment between metadata lookup and payload read.</div>
             <div class="tk">Architectural Defense</div>
-            <div class="tv"><code>policy.py</code> defines an immutable <code>VerifiedCaller(subject, tenant, scopes)</code> injected by trusted auth middleware; <code>record_service.py</code> (<code>read_record</code>) resolves <code>owner_tenant</code> strictly from <code>records.lookup(record_id)</code>, enforces <code>may_read_record</code>, and binds final data access to ID + tenant via <code>records.read_scoped(ref)</code>—mapped to AWS Bedrock AgentCore Inbound JWT Authorizer &amp; Gateway credentials.</div>
+            <div class="tv"><code>policy.py</code> defines an immutable <code>VerifiedCaller(subject, tenant, scopes)</code> injected by trusted authentication middleware; <code>record_service.py</code> (<code>read_record</code>) resolves <code>owner_tenant</code> strictly from storage (<code>records.lookup(record_id)</code>), enforces <code>may_read_record</code> outside model control, and binds payload retrieval to ID + tenant via <code>records.read_scoped(ref)</code>—mapped to AWS Bedrock AgentCore Inbound JWT Authorizer &amp; Gateway boundaries.</div>
             <div class="tk">Verification Method</div>
-            <div class="tv"><code>python -m unittest discover -v</code> executes 6 zero-dependency policy contracts (<code>test_policy.py</code>) plus service boundary mocks (<code>test_record_service.py</code>) asserting <code>read_scoped</code> is never called on denied requests.</div>
-            <div class="tk">Repo Link</div>
+            <div class="tv"><code>python -m unittest discover -v</code> runs 6 deterministic authorization contracts (<code>test_policy.py</code>) plus service boundary &amp; TOCTOU denial mocks (<code>test_record_service.py</code>) asserting <code>read_scoped</code> is never invoked on unauthorized calls.</div>
+            <div class="tk">Repository</div>
             <div class="tv"><a href="https://github.com/SearchJump/agent-tool-authorization">https://github.com/SearchJump/agent-tool-authorization</a></div>
           </div>
         </details>
 
         <details class="td">
           <summary>
-            <span class="tt">02. Multi-Tenant RAG RBAC &amp; LLM Guardrails (<code>Securing-GenAI-Workloads</code>)</span>
+            <span class="tt">02. Multi-Tenant RAG RBAC, Guardrails &amp; Action Scoring (<code>Securing-GenAI-Workloads</code>)</span>
             <span class="tg">OWASP LLM01 / LLM06 • Qdrant RBAC</span>
           </summary>
           <div class="tgrid">
             <div class="tk">Attack Surface</div>
-            <div class="tv">Horizontal privilege escalation via unfiltered vector similarity search returning confidential passages to unauthorized roles, direct prompt-override strings, and credential/API-key leakage in LLM completions.</div>
+            <div class="tv">Unfiltered vector similarity search returning confidential embeddings to standard roles, direct prompt-override strings, secret leakage in completions, and unverified autonomous agent claims/actions.</div>
             <div class="tk">Architectural Defense</div>
-            <div class="tv"><code>app.py</code> (<code>secure_rag_pipeline</code>) enforces three gates: <code>GuardrailManager.validate_input</code> (<code>guardrails.py</code>) blocks prompt-override patterns pre-retrieval; <code>SecureVectorDB.search_points</code> (<code>database.py</code>, rootless Podman Qdrant + <code>all-MiniLM-L6-v2</code>) applies query-level <code>Filter(must=[FieldCondition(key="classification", match=MatchValue(value="public"))])</code> for non-admin roles; and <code>validate_output</code> scrubs credential regex patterns.</div>
+            <div class="tv"><code>app.py</code> (<code>secure_rag_pipeline</code>) chains three deterministic layers: <code>GuardrailManager.validate_input</code> (<code>guardrails.py</code>) screens prompt-override patterns pre-retrieval; <code>SecureVectorDB.search_points</code> (<code>database.py</code>, rootless Podman Qdrant + <code>all-MiniLM-L6-v2</code>) enforces query-time <code>Filter(must=[FieldCondition(key="classification", match=MatchValue(value="public"))])</code> for non-admin callers; <code>validate_output</code> scrubs credential regexes; and <code>evaluations/score.py</code> audits unauthorized action IDs and unsupported claims offline.</div>
             <div class="tk">Verification Method</div>
-            <div class="tv"><code>python -m unittest -v test_retrieval</code> loads identically embedded synthetic passages from <code>fixtures/retrieval.json</code> into in-memory Qdrant and asserts <code>employee</code>/<code>unknown</code> roles retrieve only ID <code>{11}</code> while <code>admin</code> retrieves <code>{11, 12}</code>.</div>
-            <div class="tk">Repo Link</div>
+            <div class="tv"><code>python -m unittest -v test_retrieval</code> &amp; <code>evaluations/test_score.py</code> validate in-memory Qdrant tenant isolation (<code>employee</code>/<code>unknown</code> retrieve strictly ID <code>{11}</code>; <code>admin</code> retrieves <code>{11, 12}</code>) and action/claim scoring invariants in GitHub Actions CI.</div>
+            <div class="tk">Repository</div>
             <div class="tv"><a href="https://github.com/SearchJump/Securing-GenAI-Workloads">https://github.com/SearchJump/Securing-GenAI-Workloads</a></div>
           </div>
         </details>
@@ -163,35 +284,149 @@ details.td[open] .tg::after{content:" [-]"}
           </summary>
           <div class="tgrid">
             <div class="tk">Attack Surface</div>
-            <div class="tv">Public internet egress of sensitive prompts and completions, overly broad VPC endpoint policies permitting arbitrary IAM principals or unapproved foundation models, and lateral VPC exposure of model runtimes.</div>
+            <div class="tv">Public internet egress of confidential prompts/completions, permissive VPC endpoint policies allowing arbitrary IAM principals or unapproved foundation models, and lateral VPC exposure of model runtimes.</div>
             <div class="tk">Architectural Defense</div>
-            <div class="tv">Combines Layer-7 request/retrieval/tool boundary specs (<code>application-layer.md</code>) and network defense-in-depth (<code>network-defense.md</code>) with CloudFormation IaC (<code>private-inference.template.json</code>): deploys an <code>Interface</code> VPC Endpoint (<code>PrivateDnsEnabled: true</code>) for <code>bedrock-runtime</code>, locks TCP/443 ingress on <code>EndpointSecurityGroup</code> to <code>WorkloadSecurityGroup</code>, and scopes <code>PolicyDocument</code> (<code>bedrock:InvokeModel</code>) strictly to <code>WorkloadRoleArn</code> and <code>ModelArn</code>.</div>
+            <div class="tv">Pairs Layer-7 request/retrieval/tool boundary specs (<code>application-layer.md</code>) and network segmentation (<code>network-defense.md</code>) with CloudFormation IaC (<code>private-inference.template.json</code>): provisions an <code>Interface</code> VPC Endpoint (<code>PrivateDnsEnabled: true</code>) for <code>bedrock-runtime</code>, locks TCP/443 ingress on <code>EndpointSecurityGroup</code> strictly to <code>WorkloadSecurityGroup</code>, and scopes <code>PolicyDocument</code> (<code>bedrock:InvokeModel</code>) exclusively to <code>WorkloadRoleArn</code> and <code>ModelArn</code>.</div>
             <div class="tk">Verification Method</div>
-            <div class="tv"><code>python -m unittest -v test_template.py</code> (<code>EndpointTemplateTests</code>) statically validates interface endpoint configuration, private DNS, port-443 security-group source binding, and single-statement principal/model scoping.</div>
-            <div class="tk">Repo Link</div>
+            <div class="tv"><code>python -m unittest -v test_template.py</code> (<code>EndpointTemplateTests</code>) statically verifies interface endpoint configuration, private DNS, port-443 security-group source binding, and single-statement principal/model policy scoping.</div>
+            <div class="tk">Repository</div>
             <div class="tv"><a href="https://github.com/SearchJump/aws-genai-security-architecture">https://github.com/SearchJump/aws-genai-security-architecture</a></div>
           </div>
         </details>
+
+        <details class="td">
+          <summary>
+            <span class="tt">04. Code-Level Adversarial ML &amp; LLM Attack/Defense Suite (<code>Adversarial-Machine-Learning-Attack-Defense</code>)</span>
+            <span class="tg">MITRE ATLAS (AML.T0015 – T0051) • PyTorch / IBM ART</span>
+          </summary>
+          <div class="tgrid">
+            <div class="tk">Attack Surface</div>
+            <div class="tv">Imperceptible L<sub>2</sub> evasion perturbations (<code>AML.T0015</code>), clean-label training-data poisoning (<code>AML.T0020</code>), black-box proxy model extraction (<code>AML.T0024.002</code>), MIFace model inversion (<code>AML.T0024.001</code>), explainability anchor reconnaissance (<code>AML.T0021</code>), and RAG context prompt injection (<code>AML.T0051</code>).</div>
+            <div class="tk">Architectural Defense</div>
+            <div class="tv">11-script offensive/defensive Python codebase (<code>src/</code>): executes ResNet-50 targeted evasion &amp; neutralizes via spatial GaussianBlur denoising (<code>Evasion_Defense.py</code>); runs CIFAR-10 clean-label poisoning &amp; prunes feature outliers via Isolation Forest (<code>Poisoning_Defense.py</code>); performs MobileNetV2 extraction, ART <code>MIFace</code> MNIST reconstruction, and Alibi <code>AnchorText</code> auditing; and hardens LLM QA pipelines with structural XML boundary tags &amp; output verification (<code>LLMs_Defense.py</code>).</div>
+            <div class="tk">Verification Method</div>
+            <div class="tv"><code>python src/Verify_Audit.py</code> validates exported attack/defense artifacts across extraction counts, proxy scores, MIFace reconstructions, poisoned dataset pruning, and prompt-injection mitigation checks.</div>
+            <div class="tk">Repository</div>
+            <div class="tv"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense">https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense</a></div>
+          </div>
+        </details>
+      </div>
+
+      <div class="submods" aria-label="Additional verified security repositories">
+        <div class="smod">
+          <strong><a href="https://github.com/SearchJump/federated-cloud-identity">federated-cloud-identity</a> · Entra ID → AWS IAM Identity Center</strong>
+          SCIM/SAML workforce federation, read-only vs. JIT containment elevation, active AWS role-session revocation tracking, and CloudTrail correlation fixtures (<code>test_review.py</code>).
+        </div>
+        <div class="smod">
+          <strong><a href="https://github.com/SearchJump/secure-ml-delivery">secure-ml-delivery</a> · SageMaker Release &amp; Rollback Gates</strong>
+          Deterministic release workflow enforcing model package approval, artifact digest identity, deployment role scoping, and last-known-good rollback checks (<code>test_release_workflow.py</code>).
+        </div>
+        <div class="smod">
+          <strong><a href="https://github.com/SearchJump/cloud-incident-response">cloud-incident-response</a> · AWS Telemetry Containment Casebook</strong>
+          Correlates synthetic DNS answers, VPC Flow Logs, and CloudTrail identity events (<code>events.jsonl</code>, <code>timeline.py</code>) to drive evidence-backed workload isolation (<code>test_timeline.py</code>).
+        </div>
+        <div class="smod">
+          <strong><a href="https://github.com/SearchJump/Enterprise-AI-Security-Playbook">Enterprise-AI-Security-Playbook</a> · AI Governance &amp; PQC Migration</strong>
+          Board/CISO playbook covering MCP third-party threat modeling (NIST AI RMF, ISO/IEC 42001), STIX/TAXII SOC SOPs, and 3-phase NIST FIPS 203/204 (ML-KEM / ML-DSA) migration.
+        </div>
       </div>
     </section>
 
-    <section class="sec" aria-labelledby="cred-h">
-      <div class="kicker">03 // Attestations &amp; Governance</div>
-      <h2 class="stitle" id="cred-h">Verified Credentials &amp; Standards</h2>
+    <section class="sec" id="audit" aria-labelledby="aud-h">
+      <div class="kicker">04 // Fixed-Scope B2B Engagement</div>
+      <h2 class="stitle" id="aud-h">72-Hour Agentic AI, MCP &amp; RAG Security Audit</h2>
+      <div class="auditbox">
+        <div class="audithdr">
+          <h3>Pre-Launch &amp; Enterprise Procurement AI Security Sprint</h3>
+          <span class="abadge">72-HR TURNAROUND • &lt;30 MIN CLIENT EFFORT</span>
+        </div>
+        <div class="auditcols">
+          <div class="acol">
+            <h4>01 // Threat Boundaries Tested</h4>
+            <ul>
+              <li><strong>MCP &amp; Agent Tool Abuse:</strong> Confused-deputy escalation, LLM-controlled tenant/user IDs, over-scoped OAuth/API tokens, and missing human-in-the-loop gates.</li>
+              <li><strong>Multi-Tenant RAG Leakage:</strong> Unfiltered vector retrieval, cross-tenant metadata bypasses, and indirect prompt injection via ingested documents.</li>
+              <li><strong>Cloud Inference Exposure:</strong> Public Bedrock/Azure AI egress, overly permissive IAM/VPC endpoint policies, and spoofable agent audit logs.</li>
+            </ul>
+          </div>
+          <div class="acol">
+            <h4>02 // Execution Timeline</h4>
+            <ul>
+              <li><strong>Hour 00 (15-Min Kickoff):</strong> Read-only repo, MCP/OpenAPI tool schemas, CloudFormation/Terraform configs, and staging endpoint access.</li>
+              <li><strong>Hours 01–48 (Offensive &amp; IaC Audit):</strong> Manual architecture review + automated adversarial Python validation across OWASP LLM/Agentic Top 10 &amp; MITRE ATLAS.</li>
+              <li><strong>Hour 72 (Readout &amp; Code Fixes):</strong> Executive PDF for enterprise buyers/SOC 2 + reproducible exploit proofs + PR-ready Python/IaC remediation patches.</li>
+            </ul>
+          </div>
+          <div class="acol">
+            <h4>03 // Engineering Deliverables</h4>
+            <ul>
+              <li><strong>Executive &amp; CISO Risk Summary:</strong> Customer-shareable architecture attestation mapping controls to OWASP, NIST AI RMF, and CSA MAESTRO.</li>
+              <li><strong>Deterministic Patch Blueprints:</strong> Drop-in Python policy middleware, vector RBAC filters, and least-privilege AWS/Azure IaC diffs.</li>
+              <li><strong>Regression Test Suite:</strong> Executable unit &amp; adversarial regression tests integrated into your GitHub Actions CI pipeline.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="auditftr">
+          <span><strong>Built for Series A–C Engineering &amp; FinTech Teams:</strong> Close enterprise security reviews faster without waiting 6 weeks for a legacy pentest firm.</span>
+          <a class="btn bp" href="mailto:nikcyberintel@gmail.com?subject=72-Hour%20Agentic%20AI%20%26%20RAG%20Security%20Audit%20%E2%80%94%20Scope%20Inquiry&amp;body=Hi%20Nicolas%2C%0A%0AWe%20are%20interested%20in%20scoping%20a%2072-Hour%20AI%20Security%20Audit.%0A-%20Stack%20(AWS%20Bedrock%20%2F%20Azure%20AI%20%2F%20Vector%20DB%20%2F%20MCP)%3A%20%0A-%20Target%20Timeline%3A%20%0A">Book 15-Min Audit Scope Call →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="research" aria-labelledby="res-h">
+      <div class="kicker">05 // Published Threat Intelligence &amp; Executive Briefings</div>
+      <h2 class="stitle" id="res-h">Selected Security Research (2026)</h2>
+      <div class="rlist">
+        <article class="ritem">
+          <div class="rmeta">DEC 2026<br>CRYPTOGRAPHY</div>
+          <div class="rbody">
+            <h3><a href="https://www.linkedin.com/pulse/beyond-q-day-future-cryptographic-trust-nicolas-medina-pns0f">Beyond Q-Day — The Future of Cryptographic Trust in Cloud &amp; Agentic AI</a></h3>
+            <p>Analyzes Harvest-Now-Decrypt-Later urgency (Mosca’s inequality), hybrid X25519 + ML-KEM-768 transitions, NIST FIPS 203/204/205 standards, Cryptographic Bills of Materials (CBOM), and 90-day enterprise migration roadmaps across agentic trust boundaries.</p>
+          </div>
+        </article>
+        <article class="ritem">
+          <div class="rmeta">SEP 2026<br>AGENT CONTAINMENT</div>
+          <div class="rbody">
+            <h3><a href="https://www.linkedin.com/pulse/ai-advancing-could-slip-beyond-our-control-nicolas-medina-8x1jf">AI Is Advancing. Could It Slip Beyond Our Control? (Frontier Containment &amp; Oversight)</a></h3>
+            <p>Technical synthesis of OpenAI/Hugging Face, Anthropic, METR, and UK AISI evaluation-escape disclosures—examining reward hacking, 7% tool-call transcript spoofing, and why deterministic permission boundaries and out-of-band logging must sit outside model control.</p>
+          </div>
+        </article>
+        <article class="ritem">
+          <div class="rmeta">SEP 2026<br>THREAT TELEMETRY</div>
+          <div class="rbody">
+            <h3><a href="https://www.linkedin.com/pulse/defenders-window-closing-ai-critical-infrastructure-new-medina-kofzf">The Defender’s Window Is Closing: AI, Critical Infrastructure &amp; Cyberattack Economics</a></h3>
+            <p>43-source cross-telemetry briefing (Mandiant, CrowdStrike, Unit 42, Talos, UK NCSC, CISA/NSA/FBI PLC advisories) mapping identity-first cloud intrusions, machine-speed vulnerability compression, and 10 non-negotiable guardrails for defensive &amp; operational AI agents.</p>
+          </div>
+        </article>
+        <article class="ritem">
+          <div class="rmeta">APR 2026<br>FINTECH RESILIENCE</div>
+          <div class="rbody">
+            <h3><a href="https://www.linkedin.com/pulse/bridging-gap-integrating-bcms-crisis-management-true-nicolas-medina-vnrif">Integrating BCMS and Crisis Management for True Operational Resilience</a></h3>
+            <p>Draws on greenfield financial-sector security leadership to connect ISO 22301 Business Impact Analysis (MTD/RTO) with tactical NIST Contingency/Disaster Recovery Plans (ISCP/DRP) and EU Digital Operational Resilience Act (DORA) third-party mandates.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="credentials" aria-labelledby="cred-h">
+      <div class="kicker">06 // Attestations, Stack &amp; Governance</div>
+      <h2 class="stitle" id="cred-h">Verified Credentials &amp; Technical Stack</h2>
       <div class="cstrip">
-        <p class="cline"><span class="clab">Credentials:</span>ISC2 CC • AWS Security Champion • AWS Securing Agent Identities Demonstrated • AWS Incident Response Demonstrated • CAISR • CTIGA • Fortinet FCA &amp; FortiGate 7.6 Operator • EF SET C1 (63/100, C2 Reading)</p>
-        <p class="cline"><span class="clab">Standards:</span>OWASP LLM &amp; Agentic Top 10 • CSA MAESTRO • MITRE ATLAS • NIST AI RMF • AWS Well-Architected</p>
+        <p class="cline"><span class="clab">Core Stack:</span>Python • AWS (Bedrock, IAM Identity Center, VPC Endpoints, KMS, CloudTrail, CloudFormation, SageMaker) • Azure (Entra ID, Azure OpenAI/AI, Defender, Sentinel) • Qdrant • Semantic Kernel • PyTorch • IBM ART • Podman / Docker • Kubernetes • Linux • GitHub Actions</p>
+        <p class="cline"><span class="clab">Credentials:</span>ISC2 Certified in Cybersecurity (CC) • AWS Security Champion • AWS Securing Agent Identities Demonstrated • AWS Incident Response Demonstrated • CAISR (Certified AI Security &amp; Risk) • CTIGA • Fortinet FCA &amp; FortiGate 7.6 Operator • NVIDIA Exploring Adversarial ML • IBM Quantum-Safe Encryption</p>
+        <p class="cline"><span class="clab">Frameworks:</span>OWASP LLM &amp; Agentic Top 10 • CSA MAESTRO • MITRE ATLAS • NIST AI RMF • ISO/IEC 42001 &amp; ISO 22301 • NIST FIPS 203/204 • AWS Well-Architected</p>
+        <p class="cline"><span class="clab">Languages:</span>English — EF SET 63/100 (C1 Advanced Overall; C2 Proficient Reading) • Spanish — Native • Timezone: UTC-03:00 (Full daily US EST &amp; CST overlap)</p>
       </div>
     </section>
 
     <footer class="cbar">
       <div class="ccopy">
-        <strong>Available for US-Remote Security Engineering &amp; 72-Hour AI Security Audits</strong>
-        <span>Direct overlap with US EST &amp; CST (UTC-03:00) • nikcyberintel@gmail.com</span>
+        <strong>Available for US-Remote Cloud/AI Security Engineering &amp; 72-Hour AI Security Audits</strong>
+        <span>Direct daily overlap with US EST &amp; CST (UTC-03:00) • nikcyberintel@gmail.com</span>
       </div>
       <div class="ctas">
-        <a class="btn bp" href="mailto:nikcyberintel@gmail.com">Contact: nikcyberintel@gmail.com</a>
-        <a class="btn bs" href="./resume.pdf">Resume (PDF)</a>
+        <a class="btn bp" href="mailto:nikcyberintel@gmail.com?subject=Security%20Engineering%20%2F%2072-Hour%20Audit%20Inquiry%20%E2%80%94%20Nicolas%20Medina">Email: nikcyberintel@gmail.com</a>
+        <a class="btn bs" href="./resume.pdf">Download Resume (PDF)</a>
       </div>
     </footer>
   </div>
